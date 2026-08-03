@@ -1,6 +1,6 @@
 
 ### PUll
-``` bash
+```bash
 git pull origin <branch-name>
 ```
 
