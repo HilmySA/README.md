@@ -1,6 +1,8 @@
 
 ### PUll
+``` bash
 git pull origin <branch-name>
+```
 
 ### Add to staging area
 git add . 
