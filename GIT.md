@@ -32,4 +32,6 @@ git merge <nama-branch-yang-ingin-digabung>
 ### Change remote
 ```bash
 git remote set-url origin <https://domain/repo.git>
+git config pull.rebase false
+git pull origin <branch> --allow-unrelated-histories
 ```
