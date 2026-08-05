@@ -1,0 +1,1 @@
+.gitlab-ci.yml (Repo APP) ➔ .gitlab/deployment.yml ➔ Pipeline Downstream (Repo DEPLOY) ➔ GitLab Settings (Menu: Settings > CI/CD > Variables) ➔ scripts/deploy.sh ➔ scripts/remote-deploy.sh ➔ Docker Registry (domain.registry) ➔ Server Target (Live)
