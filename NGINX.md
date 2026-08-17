@@ -46,3 +46,8 @@ sudo apt install certbot python3-certbot-nginx -y
 ```bash
 sudo certbot --nginx -d domain.name.com
 ```
+## Cek Certificates
+
+```bash
+sudo certbot certificates
+```
