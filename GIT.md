@@ -35,3 +35,14 @@ git remote set-url origin <https://domain/repo.git>
 git config pull.rebase false
 git pull origin <branch> --allow-unrelated-histories
 ```
+
+### Create branch
+```bash
+git branch <nama-branch-baru>
+git branch <nama-branch-baru> development
+```
+
+### Delete branch
+```bash
+git branch -d <nama-branch>
+```
