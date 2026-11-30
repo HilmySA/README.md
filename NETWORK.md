@@ -37,9 +37,9 @@
 - **Browser & OS:** cek cache DNS lokal dan file `hosts` (jika ada, langsung pakai IP-nya)
 - **OS:** jika cache kosong, kirim query DNS via UDP port 53 (atau DoH TCP port 443) melewati Router NAT ke DNS Resolver (ISP / `1.1.1.1` / `8.8.8.8`)
 - **DNS Resolver:** cek cache internal (jika ada, langsung balas IP ke browser)
-- **DNS Resolver:** jika cache kosong, tanya ke Root Nameserver (`.`) di mana letak server `.com`
+- **DNS Resolver:** jika cache kosong, tanya ke Root Nameserver `a.root-servers.net` di mana letak server `.com`
 - **Root Nameserver:** balas memberi alamat TLD Nameserver `.com` `a.gtld-servers.net`
-- **DNS Resolver:** tanya ke TLD Nameserver (`.com`) siapa pengelola domain `exampleweb.com`
+- **DNS Resolver:** tanya ke TLD Nameserver `.com` siapa pengelola domain `exampleweb.com`
 - **TLD Nameserver:** balas memberi alamat DNS provider `ns1.cloudflare.com`
 - **DNS Resolver:** tanya catatan `A` / `CNAME` record milik `exampleweb.com` ke DNS Provider
 - **DNS Provider:** balas memberi IP Publik server (`103.10.20.30`) beserta durasi TTL
