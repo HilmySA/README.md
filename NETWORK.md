@@ -59,3 +59,13 @@
 - **Browser:** kirim Request HTTP terenkripsi (pakai Session Key)
 - **Nginx server:** dekripsi data / TLS Termination
 - **Nginx server:** `proxy_pass` ke Upstream dalam bentuk HTTP biasa
+
+# UFW Command
+
+```bash
+  sudo ufw allow 22/tcp
+  sudo ufw allow 80/tcp
+  sudo ufw allow 443/tcp
+  sudo ufw enable
+  sudo ufw status verbose
+```
