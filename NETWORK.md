@@ -72,10 +72,32 @@
 
 # UFW Command
 
+### Allow All HTTP,HTTPS,SSH
 ```bash
-  sudo ufw allow 22/tcp
-  sudo ufw allow 80/tcp
-  sudo ufw allow 443/tcp
-  sudo ufw enable
-  sudo ufw status verbose
+sudo ufw allow 22/tcp
+sudo ufw allow 80/tcp
+sudo ufw allow 443/tcp
+sudo ufw enable
+```
+
+### Cek Status
+```bash
+sudo ufw status
+sudo ufw status verbose
+```
+
+### Delete Allow
+```bash
+sudo ufw delete allow 80/tcp
+```
+### Allow IP
+```bash
+sudo ufw allow proto tcp from <IP> to any port 443 comment '<.......>'
+```
+
+### Allow IP Cloudflare
+```bash
+for ip in $(curl -s https://www.cloudflare.com/ips-v4); do
+  sudo ufw allow proto tcp from "$ip" to any port 443 comment 'Cloudflare IPv4'
+done
 ```
