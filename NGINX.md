@@ -1,7 +1,30 @@
-## Pasang Nginx dan SSL Let's Encrypt
+## Instal Nginx
 
 ```bash
 sudo apt install nginx -y
+```
+
+### Konfigurasi default fallback
+```bash
+sudo nano /etc/nginx/sites-available/default
+```
+
+```nginx
+server {
+    listen 80 default_server;
+    listen [::]:80 default_server;
+    listen 443 ssl http2 default_server;
+    listen [::]:443 ssl http2 default_server;
+    server_name _;
+
+    ssl_reject_handshake on;
+    return 444;
+}
+```
+
+## Pasang Nginx dan SSL Let's Encrypt
+
+```bash
 sudo nano /etc/nginx/sites-available/<domain.name.com>
 ```
 
@@ -63,9 +86,7 @@ sudo nano /etc/ssl/private/cloudflare-origin.key
 sudo chmod 600 /etc/ssl/private/cloudflare-origin.key
 ```
 
-
 ```bash
-sudo apt install nginx -y
 sudo nano /etc/nginx/sites-available/<domain.name.com>
 ```
 
