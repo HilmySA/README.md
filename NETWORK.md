@@ -4,6 +4,7 @@
 - **AWS Lightsail Firewall:** Allow port 443 dan 22 only.
 - **AWS Lightsail Firewall:** IP whitelist untuk CIDR Cloudflare di port 443.
 - **Host Firewall (ufw):** Allow port 443 dan 22 only.
+- **Host Firewall (ufw):** IP whitelist untuk CIDR Cloudflare di port 443.
 - **Nginx default_server:** Tolak TLS dan putus koneksi (444) domain asing.
 - **Docker Loopback Binding:** Ikat port container ke 127.0.0.1 hanya menerima dari Nginx.
 - **Docker Bridge Network Isolation:** Isolasi PostgreSQL di jaringan internal Docker tanpa ekspos port host.
