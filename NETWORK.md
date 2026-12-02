@@ -1,3 +1,13 @@
+# Ceklist
+- **Cloudflare DNS Proxy:** Sembunyikan IP asli server dan paksa HTTPS di edge.
+- **Cloudflare Origin CA:** pasang certificate ssl 443 dan mode full strict (Let's Encrypt perlu 80).
+- **AWS Lightsail Firewall:** Allow port 443 dan 22 only.
+- **AWS Lightsail Firewall:** IP whitelist untuk CIDR Cloudflare di port 443.
+- **Host Firewall (ufw):** Allow port 443 dan 22 only.
+- **Nginx default_server:** Tolak TLS dan putus koneksi (444) domain asing.
+- **Docker Loopback Binding:** Ikat port container ke 127.0.0.1 hanya menerima dari Nginx.
+- **Docker Bridge Network Isolation:** Isolasi PostgreSQL di jaringan internal Docker tanpa ekspos port host.
+
 # DNS Record
 
 | Record | Keterangan                                                                     |
