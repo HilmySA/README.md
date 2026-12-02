@@ -1,6 +1,7 @@
 # Ceklist
 - **Cloudflare DNS Proxy:** Sembunyikan IP asli server dan paksa HTTPS di edge.
-- **Cloudflare Origin CA:** pasang certificate ssl 443 dan mode full strict (Let's Encrypt perlu 80).
+- **Cloudflare Origin CA:** Pasang certificate ssl 443 dan mode full strict (Let's Encrypt perlu 80).
+- **Cloudflare mTLS:** Blokir koneksi dari akun cloudflare lain
 - **AWS Lightsail Firewall:** Allow port 443 dan 22 only.
 - **AWS Lightsail Firewall:** IP whitelist untuk CIDR Cloudflare di port 443.
 - **Host Firewall (ufw):** Allow port 443 dan 22 only.
